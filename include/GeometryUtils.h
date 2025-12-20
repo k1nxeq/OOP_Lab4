@@ -1,6 +1,7 @@
 #ifndef GEOMETRY_UTILS_H
 #define GEOMETRY_UTILS_H
 
+#include "Point.h"
 #include "Figure.h"
 #include "Hexagon.h"
 #include "Octagon.h"
@@ -33,7 +34,7 @@ std::unique_ptr<Figure<T>> create_figure_from_input() {
     }
 }
 
-// Перегрузка для unique_ptr
+
 template<Scalar T>
 void print_figure_info(const std::unique_ptr<Figure<T>>& fig) {
     if (!fig) return;
@@ -54,7 +55,7 @@ void print_figure_info(const std::unique_ptr<Figure<T>>& fig) {
     std::cout << "  Area (double): " << static_cast<double>(*fig) << "\n\n";
 }
 
-// Перегрузка для shared_ptr
+
 template<Scalar T>
 void print_figure_info(const std::shared_ptr<Figure<T>>& fig) {
     if (!fig) return;

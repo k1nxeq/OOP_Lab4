@@ -1,12 +1,12 @@
 #include <iostream>
 #include <memory>
 #include <vector>
-#include "Figure.h"
-#include "Hexagon.h"
-#include "Octagon.h"
-#include "Triangle.h"
-#include "Array.h"
-#include "GeometryUtils.h"
+#include "../include/Figure.h"
+#include "../include/Hexagon.h"
+#include "../include/Octagon.h"
+#include "../include/Triangle.h"
+#include "../include/Array.h"
+#include "../include/GeometryUtils.h"
 
 int main() {
     std::cout << "--- Testing Array with base type Figure<double>* ---\n";
