@@ -33,7 +33,7 @@ public:
     std::vector<Point<T>> vertices() const override {
         std::vector<Point<T>> result;
         for (const auto& ptr : vertices_vec) {
-            result.emplace_back(ptr->x, ptr->y);
+            result.push_back(ptr->x, ptr->y);
         }
         return result;
     }
